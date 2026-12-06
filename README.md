@@ -44,10 +44,10 @@ one band per step, the tables each one touches, and every line grounded in a tra
 
 ## Install
 
-First the lenscheck CLI (the flow commands live on its `flow` branch for now):
+First the lenscheck CLI, 3.5.0 or newer (the release that added `lenscheck flow`):
 
 ```bash
-pip install "git+https://github.com/AnkushSinghGandhi/lenscheck-semantic-reviewer@flow"
+pip install -U "lenscheck-semantic-reviewer>=3.5.0"
 ```
 
 Then install the skill as a Claude Code plugin:

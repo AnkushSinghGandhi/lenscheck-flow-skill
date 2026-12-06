@@ -18,7 +18,7 @@ APIs, in user order. Journeys are saved and reused; pages are cached.
 ## Steps
 0. **Setup — before the first trace.**
    - Run `$LC --help`. If it fails, stop and give the install line:
-     `pip install "git+https://github.com/AnkushSinghGandhi/lenscheck-semantic-reviewer@flow"`
+     `pip install -U "lenscheck-semantic-reviewer>=3.5.0"`
      (or set `LENSCHECK` to a checkout's `python3 <path>/cli.py`).
    - `<project>` = the folder name of the current git root, or of the first repo the user names.
      If `<journeys dir>/<project>/repos.yaml` exists, show it and ask "same repos?";
